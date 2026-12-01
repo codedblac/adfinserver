@@ -14,7 +14,7 @@ class AddressInline(admin.TabularInline):
 
 
 
-# Custom User Admin
+# Custom User
 
 @admin.register(CustomUser)
 class CustomUserAdmin(BaseUserAdmin):
