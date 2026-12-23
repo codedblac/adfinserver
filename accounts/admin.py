@@ -19,6 +19,7 @@ class AddressInline(admin.TabularInline):
 @admin.register(CustomUser)
 class CustomUserAdmin(BaseUserAdmin):
     model = CustomUser
+    
     inlines = [AddressInline]
 
     list_display = ("email", "full_name", "is_staff", "is_active", "date_joined")
