@@ -34,7 +34,6 @@ class UserManager(BaseUserManager):
 
 
 
-
 class CustomUser(AbstractBaseUser, PermissionsMixin):
     
     email = models.EmailField(_("email address"), unique=True)
